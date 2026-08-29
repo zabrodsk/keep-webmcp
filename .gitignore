@@ -5,3 +5,5 @@ dist
 *.tsbuildinfo
 playwright-report
 test-results
+demo-video/raw
+demo-video/*.webm
