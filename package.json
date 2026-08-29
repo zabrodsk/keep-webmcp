@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/clean-sites-build.mjs",
     "build": "tsc -b && vite build && node scripts/prepare-sites-build.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
