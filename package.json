@@ -5,13 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prepare-sites-build.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "demo:record": "node scripts/record-demo.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@openai/sites-vite-plugin": "^0.2.0",
     "@vitejs/plugin-react": "latest",
     "lucide-react": "latest",
     "react": "latest",
