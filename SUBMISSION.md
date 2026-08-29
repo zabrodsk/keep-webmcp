@@ -44,7 +44,7 @@ Calendar context is the next useful input, followed by optional encrypted sync. 
 
 - Live app: https://keep-webmcp.pages.dev
 - Source: https://github.com/zabrodsk/keep-webmcp
-- Demo video: `demo-video/keep-webmcp-demo.mp4`, ready for YouTube upload
+- Demo video: https://youtu.be/36Y5Wv5Vy-w
 
 ## Demo video script, about 2 minutes
 

@@ -6,7 +6,7 @@ Keep is a local-first personal relationship desk built for the [OpenAI WebMCP Ch
 
 ![Keep relationship board with Priya's promise desk open](submission-assets/keep-board.png)
 
-The repository includes a [27-second narrated browser demo](demo-video/keep-webmcp-demo.mp4) recorded against the live deployment. It invokes the registered WebMCP tools through an in-page test host and captures their real UI mutations.
+Watch the [27-second narrated browser demo on YouTube](https://youtu.be/36Y5Wv5Vy-w). It was recorded against the live deployment, invokes the registered WebMCP tools through an in-page test host, and captures their real UI mutations. The source MP4 is also included in `demo-video/`.
 
 ## Why WebMCP
 
