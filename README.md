@@ -14,20 +14,26 @@ All state lives in `localStorage` under `keep.v1`. The included people and organ
 
 ## WebMCP tools
 
-| Tool | What it does |
-| --- | --- |
-| `list_people` | Searches the board by text, pipeline, staleness, or open promises. |
-| `who_needs_attention` | Ranks stale relationships, overdue promises, and people waiting on the user. |
-| `get_person` | Returns one compact relationship history. |
-| `add_person` | Adds and displays a new person. |
-| `move_person` | Moves a card. Archiving requires confirmation. |
-| `log_interaction` | Appends a note, call, meeting, or message and updates last touch. |
-| `extract_promises_from_note` | Runs a deterministic, injection-resistant commitment extractor. |
-| `resolve_promise` | Marks a promise kept or dropped. Dropping requires confirmation. |
-| `draft_message` | Creates an editable local draft. Nothing leaves the browser. |
-| `mark_sent` | Records a message the human confirms they already sent. |
+| Tool                         | What it does                                                                 |
+| ---------------------------- | ---------------------------------------------------------------------------- |
+| `list_people`                | Searches the board by text, pipeline, staleness, or open promises.           |
+| `who_needs_attention`        | Ranks stale relationships, overdue promises, and people waiting on the user. |
+| `get_person`                 | Returns one compact relationship history.                                    |
+| `add_person`                 | Adds and displays a new person.                                              |
+| `update_person`              | Updates profile context, cadence, tags, and next actions.                    |
+| `move_person`                | Moves a card. Archiving requires confirmation.                               |
+| `log_interaction`            | Appends a note, call, meeting, or message and updates last touch.            |
+| `extract_promises_from_note` | Runs a deterministic, injection-resistant commitment extractor.              |
+| `resolve_promise`            | Marks a promise kept or dropped. Dropping requires confirmation.             |
+| `snooze`                     | Defers attention for one person or promise.                                  |
+| `suggest_followup`           | Creates talking points and a visible suggestion without drafting.            |
+| `draft_message`              | Creates an editable local draft. Nothing leaves the browser.                 |
+| `revise_draft`               | Applies a deterministic revision to an open draft.                           |
+| `mark_sent`                  | Records a message the human confirms they already sent.                      |
 
 Read tools use `readOnlyHint`. Promise extraction uses `untrustedContentHint`; note contents are parsed as text and never executed as instructions.
+
+The registered tool set follows the page state. With no selected card, the agent sees discovery and creation tools. Selecting a relationship adds its relevant read and write actions. Promise and draft tools appear only when the selected person has those objects. Archived relationships expose only read and restore actions.
 
 ## Run it
 
