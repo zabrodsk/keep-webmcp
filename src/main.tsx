@@ -418,7 +418,7 @@ function App() {
         <div className="board-head">
           <div>
             <h2>Relationships</h2>
-            <span>{people.length} people</span>
+            <span>{state.people.length} people · archived hidden</span>
           </div>
           <button
             onClick={() =>

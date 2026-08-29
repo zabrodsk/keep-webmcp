@@ -4,6 +4,8 @@ Remember people. Don't impersonate them.
 
 Keep is a local-first personal relationship desk built for the [OpenAI WebMCP Challenge](https://openai.com/webmcp-challenge/). It turns messy notes into visible promises, ranks relationships that need attention, and drafts the next message. It never sends one.
 
+![Keep relationship board with Priya's promise desk open](submission-assets/keep-board.png)
+
 ## Why WebMCP
 
 A browser agent should not have to infer which card is open, scrape a kanban board, or guess whether a draft was sent. Keep exposes the verbs its interface already uses through `document.modelContext.registerTool`. Every write updates the human interface immediately.
