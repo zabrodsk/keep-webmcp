@@ -71,7 +71,9 @@ const runTool = async (name, args) => {
   await pause(1300);
 };
 
-await page.goto("https://keep-webmcp.pages.dev", { waitUntil: "networkidle" });
+await page.goto("https://keep-webmcp.zabrodsk.chatgpt.site", {
+  waitUntil: "networkidle",
+});
 await page.evaluate(() => localStorage.clear());
 await page.reload({ waitUntil: "networkidle" });
 await pause(1800);

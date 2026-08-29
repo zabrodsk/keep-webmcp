@@ -42,7 +42,7 @@ Calendar context is the next useful input, followed by optional encrypted sync. 
 
 ## Links
 
-- Live app: https://keep-webmcp.pages.dev
+- Live app on OpenAI Sites: https://keep-webmcp.zabrodsk.chatgpt.site
 - Source: https://github.com/zabrodsk/keep-webmcp
 - Demo video: https://youtu.be/36Y5Wv5Vy-w
 
